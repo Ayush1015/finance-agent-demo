@@ -109,10 +109,3 @@ supply your own API key.
 
 FastAPI, SQLAlchemy 2, PostgreSQL, pydantic v2, pytest. Optional Gemini
 function calling via `google-genai`.
-
-## Provenance
-
-AI-assisted project: designed and generated with an AI assistant, then
-reviewed, tested and verified by hand. Built as a learning/demo project
-to show how LLM tool calling can sit safely on top of payment-style
-integrity patterns.
